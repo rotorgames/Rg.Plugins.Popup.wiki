@@ -14,7 +14,10 @@ This page talks about events, methods and properties of `Rg.Plugins.Popup.Pages.
 
 ### Overrided Methods
 
-**OnAppearingAnimationBegin**, **OnAppearingAnimationEnd**, **OnDisappearingAnimationBegin**, **OnDisappearingAnimationEnd**, **OnAppearingAnimationBeginAsync**, **OnAppearingAnimationEndAsync**, **OnDisappearingAnimationBeginAsync**, **OnDisappearingAnimationEndAsync** - These methods are used for customize an animation in the `PopupPage`. [[See more information about overrided methods of PopupPage for animations]]
+* **OnBackButtonPressed** - Invoked when a hardware back button is pressed
+* **OnBackgroundClicked** - Invoked when a background of the `PopupPage` is clicked
+
+`PopupPage` has some virtual methods for supporting a custom animation also. [[See more information about it here|Animations]]
 
 ### System Padding Description
 
