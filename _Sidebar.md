@@ -5,3 +5,4 @@
   * [[Navigation|Navigation]]
   * [[Animations|Animations]]
 * [[Troubleshooting|Troubleshooting]]
+* [[Migration from v1.0.x to v1.1.x|Migration from v1.0.x to v1.1.x]]
