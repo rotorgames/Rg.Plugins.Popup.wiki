@@ -1,6 +1,6 @@
 ## Getting Started with Rg.Plugins.Popup
 
-**Rg.Plugins.Popup** - is a cross platform plugin for [Xamarin.Forms](https://www.xamarin.com/forms) which allows to open Xamarin.Forms pages as a popup that can be shared across iOS, Android and UWP (macOS supporting will be soon).
+One version of the plugin must be installed to each native project and PCL/Net.Standard before to be used.
 
 ## Initialization
 
