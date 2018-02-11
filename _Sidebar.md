@@ -1,4 +1,5 @@
 * [[Home|Home]]
 * [[Getting started|Getting started]]
-* [[How to use| How to use]]
 * [[Troubleshooting|Troubleshooting]]
+* [[How to use| Navigation]]
+  * [[Navigation| Navigation]]
