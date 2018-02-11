@@ -39,7 +39,7 @@ namespace MyProject
 {
     public partial class MyPopupPage : Rg.Plugins.Popup.Pages.PopupPage
     {
-        public UserAnimationPage()
+        public MyPopupPage()
         {
             InitializeComponent();
         }
