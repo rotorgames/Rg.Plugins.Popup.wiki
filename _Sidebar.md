@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[Getting started|Getting started]]
-* [[How to use|How to use]]
+* [[How to use|PopupPage]]
   * [[PopupPage|PopupPage]]
   * [[Navigation|Navigation]]
   * [[Animations|Animations]]
