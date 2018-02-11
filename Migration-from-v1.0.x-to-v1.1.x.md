@@ -10,8 +10,8 @@ Beginning with v1.1.x you should not use `PopupNavigation` globally. You should 
 
 #### Changes
 * **IsAnimating** to **IsAnimationEnabled**
-* `Task` **OnAppearingAnimationEnd()** to `void` **OnAppearingAnimationEnd()** - That to use async OnAppearingAnimationEnd method just use `Task` **OnAppearingAnimationEndAsync()**
-* `Task` **OnDisappearingAnimationBegin()** to `void` **OnDisappearingAnimationBegin()** - That to use async OnDisappearingAnimationBegin method just use `Task` **OnDisappearingAnimationBeginAsync()**
+* `Task OnAppearingAnimationEnd()` to `void OnAppearingAnimationEnd()` - That to use async `OnAppearingAnimationEnd` method just use `Task OnAppearingAnimationEndAsync()`
+* `Task OnDisappearingAnimationBegin()` to `void OnDisappearingAnimationBegin()` - That to use async `OnDisappearingAnimationBegin` method just use `Task OnDisappearingAnimationBeginAsync()`
 
 #### Features
 You can see all new features of PopupPage [[here|PopupPage]].
