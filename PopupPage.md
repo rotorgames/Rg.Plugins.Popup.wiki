@@ -20,6 +20,9 @@ That to open a popup page you should create new class or xaml file and extend it
 
 `PopupPage` has some virtual methods for supporting a custom animation also. [[See more information about it here|Animations]]
 
+## Clickable Background Zone
+If you set `Fill` or `FillAndExpand` for `VerticalOptions` and `HorizontalOptions` for a main view in the `PopupPage` then **OnBackgroundClicked** and **CloseWhenBackgroundIsClicked** don't work. It happens because the view fills all clickable zone and catches all touches. You should set `Center`, `CenterAndExpand`, `Start`, `StartAndExpand`, `End` or `EndAndExpand` for `VerticalOptions` and `HorizontalOptions` that **OnBackgroundClicked** and **CloseWhenBackgroundIsClicked** work.
+
 ## System Padding Description
 
 `SystemPadding` is left, top, right and button offsets for native platforms. For example it can be a height of title bar on Android and iOS, software navigation buttons bar on Android AppCompat or height of keyboard from a bottom.
