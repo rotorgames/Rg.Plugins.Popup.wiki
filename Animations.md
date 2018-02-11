@@ -1,6 +1,6 @@
 This page talks about animations and how to work with them.
 
-### Animations
+### Default Animations
 
 The plugin has default animations which you can use very simply. There are all default animations in the `Rg.Plugins.Popup.Animations`.
 
