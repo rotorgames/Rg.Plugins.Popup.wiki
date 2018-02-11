@@ -12,7 +12,7 @@ This page talks about events, methods and properties of `Rg.Plugins.Popup.Pages.
 * **HasSystemPadding** - Enables or disabled applying `SystemPadding` for the `PopupPage` 
 * **SystemPadding** - Gets current system padding. [See more information about it](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/PopupPage#system-padding-description)
 
-### Overrided Methods
+### Virtual Methods
 
 * **OnBackButtonPressed** - Invoked when a hardware back button is pressed
 * **OnBackgroundClicked** - Invoked when a background of the `PopupPage` is clicked
