@@ -2,5 +2,6 @@
 * [[Getting started|Getting started]]
 * [[Troubleshooting|Troubleshooting]]
 * [[How to use|How to use]]
+  * [[PopupPage|PopupPage]]
   * [[Navigation|Navigation]]
   * [[Animations|Animations]]
