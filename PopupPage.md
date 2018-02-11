@@ -21,7 +21,7 @@ That to open a popup page you should create new class or xaml file and extend it
 `PopupPage` has some virtual methods for supporting a custom animation also. [[See more information about it here|Animations]]
 
 ## Clickable Background Zone
-If you set `Fill` or `FillAndExpand` for `VerticalOptions` and `HorizontalOptions` for a main view in the `PopupPage` then **OnBackgroundClicked** and **CloseWhenBackgroundIsClicked** don't work. It happens because the view fills all clickable zone and catches all touches. You should set `Center`, `CenterAndExpand`, `Start`, `StartAndExpand`, `End` or `EndAndExpand` for `VerticalOptions` and `HorizontalOptions` that **OnBackgroundClicked** and **CloseWhenBackgroundIsClicked** work.
+If you set `Fill` or `FillAndExpand` for `VerticalOptions` and `HorizontalOptions` for a main view in the `PopupPage` then **OnBackgroundClicked** and **CloseWhenBackgroundIsClicked** don't work. It happens because the view fills all clickable zone and catches all touches. You should set `Center`, `CenterAndExpand`, `Start`, `StartAndExpand`, `End` or `EndAndExpand` for `VerticalOptions` and `HorizontalOptions` that **OnBackgroundClicked** and **CloseWhenBackgroundIsClicked** are invoked.
 
 ## System Padding Description
 
