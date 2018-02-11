@@ -1,5 +1,3 @@
-## PopupPage
-
 That to open a popup page you should create new class or xaml file and extend it from `Rg.Plugins.Popup.Pages.PopupPage`
 
 ### Example
@@ -120,13 +118,3 @@ namespace MyProject
     }
 }
 ```
-
-## PopupPage
-
-### Events
-
-* **BackgroundClicked** - Invoked when a background of the popup page is clicked
-
-### Properties
-
-* ****
