@@ -1,4 +1,4 @@
-This page talks about events and properties of `Rg.Plugins.Popup.Pages.PopupPage` and how to work with them
+This page talks about events, methods and properties of `Rg.Plugins.Popup.Pages.PopupPage` and how to work with them
 
 ### Events
 
@@ -11,6 +11,10 @@ This page talks about events and properties of `Rg.Plugins.Popup.Pages.PopupPage
 * **CloseWhenBackgroundIsClicked** - Enables or disables closing popup page, when a background of the `PopupPage` is clicked
 * **HasSystemPadding** - Enables or disabled applying `SystemPadding` for the `PopupPage` 
 * **SystemPadding** - Gets current system padding. [See more information about it](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/PopupPage#system-padding-description)
+
+### Overrided Methods
+
+**OnAppearingAnimationBegin**, **OnAppearingAnimationEnd**, **OnDisappearingAnimationBegin**, **OnDisappearingAnimationEnd**, **OnAppearingAnimationBeginAsync**, **OnAppearingAnimationEndAsync**, **OnDisappearingAnimationBeginAsync**, **OnDisappearingAnimationEndAsync** - These methods are used for customize an animation in the `PopupPage`. [[See more information about overrided methods of PopupPage for animations]]
 
 ### System Padding Description
 
