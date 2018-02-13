@@ -56,7 +56,7 @@ if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)
 
 ## Android Back Button
 
-That an Android back button working with the plugin, you should invoke `Rg.Plugins.Popup.Popup.SendBackPressed` in your `MainActivity` in override method `OnBackPressed`
+For Android back button to work with the plugin, you should invoke `Rg.Plugins.Popup.Popup.SendBackPressed` in your `MainActivity` in override method `OnBackPressed`
 
 ```csharp
 public class MainActivity : global::Xamarin.Forms.Platform.Android.FormsAppCompatActivity
