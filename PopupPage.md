@@ -1,5 +1,5 @@
-This page talks about events, methods and properties of `Rg.Plugins.Popup.Pages.PopupPage` and how to work with them.
-That to open a popup page you should create new class or xaml file and extend it from `Rg.Plugins.Popup.Pages.PopupPage`.
+This page tells about events, methods and properties of `Rg.Plugins.Popup.Pages.PopupPage` and how to work with them.
+To open a popup page you should create new class or xaml file and extend it from `Rg.Plugins.Popup.Pages.PopupPage`.
 
 ## Events
 
@@ -25,7 +25,7 @@ If you set `Fill` or `FillAndExpand` for `VerticalOptions` and `HorizontalOption
 
 ## System Padding Description
 
-`SystemPadding` is left, top, right and button offsets for native platforms. For example it can be a height of title bar on Android and iOS, software navigation buttons bar on Android AppCompat or height of keyboard from a bottom.
+`SystemPadding` is left, top, right and bottom offsets for native platforms. For example it can be a height of title bar on Android and iOS, software navigation buttons bar on Android AppCompat or height of keyboard from a bottom.
 
 ![Android SystemPadding](https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-droid.png) ![iOS SystemPadding](https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-ios.png)
 
