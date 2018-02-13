@@ -138,7 +138,7 @@ namespace MyProject
             return base.OnBackButtonPressed();
         }
 
-        // Invoced when background is clicked
+        // Invoked when background is clicked
         protected override bool OnBackgroundClicked()
         {
             // Return false if you don't want to close this popup page when a background of the popup page is clicked
