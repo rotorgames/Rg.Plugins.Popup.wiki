@@ -9,6 +9,6 @@ The plugin has been developing and improving since the beginning of 2016 and you
 You can read [the roadmap of the plugin here](https://github.com/rotorgames/Rg.Plugins.Popup/projects/1).
 I add here information about new features, bug fixing and my ideas.
 
-You should read [[Getting started|Getting started]] before to use this plugin.
+You should read [[Getting started|Getting started]] before using this plugin.
 
 If you have a problem with the plugin, please read [[Troubleshooting|Troubleshooting]] page. If it doesn't help you, don't hesitate, [create a new issue here](https://github.com/rotorgames/Rg.Plugins.Popup/issues).
