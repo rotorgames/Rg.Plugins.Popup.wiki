@@ -1,4 +1,4 @@
-This page talks about animations and how to work with them.
+This page tells about animations and how to work with them.
 
 ## Default Animations
 
@@ -13,11 +13,11 @@ All default animations have these properties:
 
 #### Default Animations
 
-* **FadeAnimation** - Is a simplest animation. It just changes opacity `Content` of `PopupPage` and opacity of background. 
+* **FadeAnimation** - the simplest animation. It just changes opacity `Content` of `PopupPage` and opacity of background. 
 * **MoveAnimation** - The move animation. You can set left, top, right, bottom and center for appearing and disappearing.
   * **PositionIn** - Start position for the appearing animation
   * **PositionOut** - End position for the disappearing animation
-* **ScaleAnimation** - Is scale and move animations in the one animation.
+* **ScaleAnimation** - Scale and move animations in the one animation.
   * **PositionIn** - Start position for the appearing animation
   * **PositionOut** - End position for the disappearing animation
   * **ScaleIn** - Start scale for appearing animation
@@ -25,14 +25,14 @@ All default animations have these properties:
 
 ## Custom Animations
 
-That to create a custom animation you should create a class which implements `Rg.Plugins.Popup.Interfaces.Animations.IPopupAnimation`.
+To create a custom animation you should create a class which implements `Rg.Plugins.Popup.Interfaces.Animations.IPopupAnimation`.
 
 #### IPopupAnimation methods
 
-* **Preparing** - Is invoked before a `PopupPage` appears
-* **Disposing** - Is invoked after a `PopupPage` disappers
-* **Appearing** - Is invoked when an appearing animation should animate a `PopupPage`
-* **Disappearing** - Is invoked when an disappearing animation should animate a `PopupPage`
+* **Preparing** - Invoked before a `PopupPage` appears
+* **Disposing** - Invoked after a `PopupPage` disappers
+* **Appearing** - Invoked when an appearing animation should animate a `PopupPage`
+* **Disappearing** - Invoked when an disappearing animation should animate a `PopupPage`
 
 ## Apply Animations
 
