@@ -30,7 +30,7 @@ namespace Rg.Plugins.Popup.Contracts
 
 ## Xamarin.Forms.INavigation (NavigationExtension)
 
-I don't recommend to use it but you can if you want. That to use it you should use `Rg.Plugins.Popup.Extensions.NavigationExtension`. It allows to use the popup navigation in your xamarin forms pages.
+I don't recommend to use it but you can if you want. To apply it you should use `Rg.Plugins.Popup.Extensions.NavigationExtension`. It allows to use the popup navigation in your xamarin forms pages.
 
 ```csharp
 using Rg.Plugins.Popup.Pages;
