@@ -12,6 +12,9 @@ To open a popup page you should create new class or xaml file and extend it from
 * **CloseWhenBackgroundIsClicked** - Enables or disables closing popup page, when a background of the `PopupPage` is clicked
 * **HasSystemPadding** - Enables or disabled applying `SystemPadding` for the `PopupPage` 
 * **SystemPadding** - Gets current system padding. [See more information about it](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/PopupPage#system-padding-description)
+* **SystemPaddingSide** - Allows to set only one or a few sides for calculation `SystemPadding` in `PopupPage`. `SystemPadding` property contains all sides whatever `SystemPaddingSide` is set.
+* **HasKeyboardOffset** - Set it as `false` to avoid resizing `PopupPage` when a keyboard appears. Default `true`.
+* **KeyboardOffset** - A keyboard offset from bottom. If it is 0 then there is not a keybord on the screen.
 * **BackgroundInputTransparent** - true if a background of `PopupPage` should receive input and should, instead, pass inputs to the elements that are visually behind the current visual element. **Works only on Android and iOS at the moment**.
 
 ## Virtual Methods
@@ -26,7 +29,7 @@ If you set `Fill` or `FillAndExpand` for `VerticalOptions` and `HorizontalOption
 
 ## System Padding Description
 
-`SystemPadding` is left, top, right and bottom offsets for native platforms. For example it can be a height of title bar on Android and iOS, software navigation buttons bar on Android AppCompat or height of keyboard from a bottom.
+`SystemPadding` is left, top, right and bottom offsets for native platforms. For example it can be a height of title bar on Android and iOS, software navigation buttons bar on Android AppCompat or height of keyboard from a bottom. You can select only one or a few sides using `SystemPaddingSide` or to avoid resizing a popup page you can  set `HasSystemPadding` to `false`. Also if a keyboard appears a popup page will be resized using `KeyboardOffset` but you can avoid this behavior if you set `HasKeyboardOffset` to `false`
 
 ![Android SystemPadding](https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-droid.png) ![iOS SystemPadding](https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-ios.png)
 
