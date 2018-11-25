@@ -12,7 +12,7 @@ To open a popup page you should create new class or xaml file and extend it from
 * **CloseWhenBackgroundIsClicked** - Enables or disables closing popup page, when a background of the `PopupPage` is clicked
 * **HasSystemPadding** - Enables or disabled applying `SystemPadding` for the `PopupPage` 
 * **SystemPadding** - Gets current system padding. [See more information about it](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/PopupPage#system-padding-description)
-* **SystemPaddingSides** - Allows to set only one or a few sides for calculation `SystemPadding` in `PopupPage`. `SystemPadding` property contains all sides whatever `SystemPaddingSides` is set.
+* **SystemPaddingSides** - Allows to set only one or a few sides for calculation `SystemPadding` in `PopupPage`. `SystemPadding` property contains all sides whatever how the `SystemPaddingSides` property is set.
 * **HasKeyboardOffset** - Set it as `false` to avoid resizing `PopupPage` when a keyboard appears. Default `true`.
 * **KeyboardOffset** - A keyboard offset from bottom. If it is 0 then there is not a keybord on the screen.
 * **BackgroundInputTransparent** - true if a background of `PopupPage` should receive input and should, instead, pass inputs to the elements that are visually behind the current visual element. **Works only on Android and iOS at the moment**.
