@@ -31,7 +31,8 @@ If you set `Fill` or `FillAndExpand` for `VerticalOptions` and `HorizontalOption
 
 `SystemPadding` is left, top, right and bottom offsets for native platforms. For example it can be a height of title bar on Android and iOS, software navigation buttons bar on Android AppCompat or height of keyboard from a bottom. You can select only one or a few sides using `SystemPaddingSides` or to avoid resizing a popup page you can  set `HasSystemPadding` to `false`. Also if a keyboard appears a popup page will be resized using `KeyboardOffset` but you can avoid this behavior if you set `HasKeyboardOffset` to `false`
 
-![Android SystemPadding](https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-droid.png) ![iOS SystemPadding](https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-ios.png)
+<img src="https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-droid.png" alt="drawing" height="600"/>
+<img src="https://github.com/rotorgames/Rg.Plugins.Popup/blob/master/icons/system-padding-ios.png" alt="drawing" height="600"/>
 
 ## PopupPage implementation example
 
