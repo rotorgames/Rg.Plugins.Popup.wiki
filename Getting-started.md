@@ -42,7 +42,7 @@ namespace HelloXamarinFormsWorld.Android
     }
 }
 ```
-Also, you need to override `OnBackPressed` for `MainActivity`. For more information see [Android Back Button chapter](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/Getting-started/_edit#android-back-button)
+Also, you need to override `OnBackPressed` for `MainActivity`. For more information see [Android Back Button chapter](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/Getting-started#android-back-button)
 #### Universal Windows Platform
 In Universal Windows Platform (UWP) applications, the Init method that initializes the Rg.Plugins.Popup is invoked from the App class:
 ```csharp
