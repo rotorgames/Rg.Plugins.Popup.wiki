@@ -46,13 +46,14 @@ namespace HelloXamarinFormsWorld.Android
 In Universal Windows Platform (UWP) applications, the Init method that initializes the Rg.Plugins.Popup is invoked from the App class:
 ```csharp
 Rg.Plugins.Popup.Popup.Init();
-Xamarin.Forms.Forms.Init (e);
+Xamarin.Forms.Forms.Init(e, Rg.Plugins.Popup.Popup.GetExtraAssemblies());
 
 if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)
 {
   ...
 }
 ```
+You can read more information about "why do I need to use `GetExtraAssemblies`" in [the troubleshooting documentation page](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/Troubleshooting#uwp-troubleshooting).
 
 ## Android Back Button
 
