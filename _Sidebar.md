@@ -4,5 +4,6 @@
   * [[PopupPage|PopupPage]]
   * [[Navigation|Navigation]]
   * [[Animations|Animations]]
+  * [[Testing|Testing]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Migration from v1.0.x to v1.1.x|Migration from v1.0.x to v1.1.x]]
