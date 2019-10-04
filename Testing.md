@@ -31,6 +31,16 @@ namespace Project.Tests
 
             PopupNavigation.SetInstance(instance);
         }
+
+        [Test]
+        public void Your_Test()
+        {
+            // It's your mock of INavigationService
+            var popupInstance = PopupNavigation.Instance;
+
+            // Do your tests
+            ...
+        }
     }
 }
 ```
