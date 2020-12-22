@@ -56,6 +56,43 @@ if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)
 ```
 You can read more information about "why do I need to use `GetExtraAssemblies`" in [the troubleshooting documentation page](https://github.com/rotorgames/Rg.Plugins.Popup/wiki/Troubleshooting#uwp-troubleshooting).
 
+
+#### Mac
+
+```csharp
+ [Register("AppDelegate")]
+    public class AppDelegate : FormsApplicationDelegate
+    {
+        public AppDelegate() ...
+
+        public sealed override NSWindow MainWindow { get; }
+
+        public override void DidFinishLaunching(NSNotification notification)
+        {
+            Rg.Plugins.Popup.Popup.Init();
+            Forms.Init();
+            LoadApplication(new App());
+            base.DidFinishLaunching(notification);
+        }
+    }
+```
+
+#### Tizen
+
+```csharp
+	class Program : global::Xamarin.Forms.Platform.Tizen.FormsApplication
+	{
+               	protected override void OnCreate() ...
+		static void Main(string[] args)
+		{
+			var app = new Program();
+                        Rg.Plugins.Popup.Tizen.Popup.Init();
+			Forms.Init(app, true);
+			app.Run(args);
+		}
+	}
+
+```
 ## Android Back Button
 
 For Android back button to work with the plugin, you should invoke `Rg.Plugins.Popup.Popup.SendBackPressed` in your `MainActivity` in override method `OnBackPressed`
