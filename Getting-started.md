@@ -34,7 +34,7 @@ namespace HelloXamarinFormsWorld.Android
         {
             base.OnCreate(bundle);
 
-            Rg.Plugins.Popup.Popup.Init(this, bundle);
+            Rg.Plugins.Popup.Popup.Init(this);
         
             Xamarin.Forms.Forms.Init(this, bundle);
             LoadApplication (new App ());
