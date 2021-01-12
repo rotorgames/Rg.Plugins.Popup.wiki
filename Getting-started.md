@@ -97,6 +97,23 @@ You can read more information about "why do I need to use `GetExtraAssemblies`" 
 
 For Android back button to work with the plugin, you should invoke `Rg.Plugins.Popup.Popup.SendBackPressed` in your `MainActivity` in override method `OnBackPressed`
 
+For the Base Case usage, you can simply use
+
+```csharp
+public class MainActivity : global::Xamarin.Forms.Platform.Android.FormsAppCompatActivity
+{
+    ...
+
+    public override void OnBackPressed()
+    {
+        Rg.Plugins.Popup.Popup.SendBackPressed(base.OnBackPressed);
+    }
+    ...
+}
+```
+
+However, since `Rg.Plugins.Popup.Popup.SendBackPressed(base.OnBackPressed)` returns a bool, you can use this to create special behaviours for the back button press that are dependant on whether or not there are any pages currently on the popup stack
+
 ```csharp
 public class MainActivity : global::Xamarin.Forms.Platform.Android.FormsAppCompatActivity
 {
