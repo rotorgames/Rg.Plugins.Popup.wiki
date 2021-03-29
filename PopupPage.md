@@ -16,11 +16,16 @@ To open a popup page you should create new class or xaml file and extend it from
 * **HasKeyboardOffset** - Set it as `false` to avoid resizing `PopupPage` when a keyboard appears. Default `true`.
 * **KeyboardOffset** - A keyboard offset from bottom. If it is 0 then there is not a keybord on the screen.
 * **BackgroundInputTransparent** - true if a background of `PopupPage` should receive input and should, instead, pass inputs to the elements that are visually behind the current visual element. **Works only on Android and iOS at the moment**.
+* **BackgroundClickedCommand** - A Bindable Command that is automatically executed when the *BackgroundClicked* event is invoked
+* **BackgroundClickedCommandParameter** An Optional Parameter that will be passed into the *BackgroundClickedCommand* when it is executed
+* **AndroidTalkbackAccessibilityWorkaround** - (Android Only) Set as true to allow for a Popups to take focus of TalkBack, this can cause minor side effects however, read more [here](https://github.com/rotorgames/Rg.Plugins.Popup/issues/585)
 
 ## Virtual Methods
 
 * **OnBackButtonPressed** - Invoked when a hardware back button is pressed
 * **OnBackgroundClicked** - Invoked when a background of the `PopupPage` is clicked
+
+
 
 `PopupPage` has some virtual methods for supporting a custom animation also. [[See more information about it here|Animations]]
 
